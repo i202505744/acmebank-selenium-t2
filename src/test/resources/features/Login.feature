@@ -6,3 +6,7 @@ Feature: Login ACME Bank
   Scenario: Login exitoso
     When Se completa el formulario con el username "admin" y el password "12345"
     Then Se verifica que el mensaje es "Bienvenido, admin"
+
+  Scenario: Credenciales invalidas
+    When Se completa el formulario con el username "hola" y el password "adios"
+    Then Se verifica que el mensaje es "Credenciales inválidas"
